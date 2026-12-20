@@ -2,6 +2,20 @@
 
 A small education website built with WordPress, Astra and the block editor. The site has a static Home page, an About Us page and a Contact page. A custom PHP plugin keeps the latest announcement on the homepage.
 
+## Screenshots
+
+### Homepage
+
+![Med Academy homepage with the latest exam registration announcement](screenshots/homepage.webp)
+
+### Announcement
+
+![Registration details after following the homepage link](screenshots/announcement.webp)
+
+### WordPress admin
+
+![Med Academy Announcements enabled in the WordPress Plugins screen](screenshots/plugins.webp)
+
 ## Try it locally
 
 1. Create a WordPress site in Local. For the demo layout, activate Astra and publish **Home**, **About Us** and **Contact**. Add them to the primary navigation.
