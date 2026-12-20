@@ -1,0 +1,26 @@
+.med-academy-notice {
+    margin: 0 0 2rem;
+    padding: 1.25rem 1.5rem;
+    border-inline-start: 4px solid #087d75;
+    border-radius: 0 12px 12px 0;
+    background: #edf8f6;
+    color: #08615b;
+    overflow-wrap: anywhere;
+}
+.med-academy-notice strong {
+    display: block;
+    margin-bottom: .4rem;
+    font-size: .8rem;
+    letter-spacing: .075em;
+    text-transform: uppercase;
+}
+.med-academy-notice a {
+    font-size: clamp(1.1rem, 3vw, 1.45rem);
+    line-height: 1.4;
+    font-weight: 650;
+    color: #123456;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+.med-academy-notice a:hover { color: #08615b; }
+.med-academy-notice a:focus-visible { outline: 3px solid #08615b; outline-offset: 3px; }
